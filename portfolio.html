@@ -15,6 +15,10 @@ section.section{padding:56px 0;border-bottom:1px solid var(--line)}.section-head
 .demo-frame{aspect-ratio:16/9;background:#211730;border:0;border-radius:14px;width:100%;display:block}.demo-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}.demo-chapters{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px 14px;list-style:none;padding:0;color:var(--muted);font-size:.9rem}.demo-chapters li{margin:0}.footer{background:#25183d;color:#e7d8f8;padding:23px 0}.footer p{color:inherit;font-size:.86rem}.footer .shell{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.footer a{color:#e7d8f8}.jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:14px}.jump a{background:white;border:1px solid var(--line);border-radius:9px;padding:8px 11px;font-size:.9rem;font-weight:700;text-decoration:none}.jump a:hover{background:#f1e7fa}
 @media(max-width:720px){.shell{width:calc(100% - 32px)}.top .shell{align-items:flex-start;flex-direction:column;padding:9px 0;gap:4px}.nav{gap:3px 11px}html{scroll-padding-top:116px}.hero .shell{grid-template-columns:1fr;gap:0}.hero-copy{padding:33px 0 5px}.hero-img{width:min(100%,510px);max-height:237px;margin:auto}.grid,.grid.two{grid-template-columns:1fr}.jump{grid-template-columns:repeat(2,minmax(0,1fr))}section.section{padding:36px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.feature-video {display:flex; flex-direction:column; gap:10px; min-width:0}
+.feature-video p {margin:0;flex:1}
+.feature-video>a {font-size:.88rem}
+.feature-video .demo-frame{border-radius:10px}
 </style>
 </head>
 <body>
@@ -85,14 +89,42 @@ section.section{padding:56px 0;border-bottom:1px solid var(--line)}.section-head
 </div></section>
 
 <section id="demo" class="section"><div class="shell">
-    <div class="section-head"><h2>操作デモ</h2><p>公開した商品デモの実画面を録画しました。カテゴリーから商品を絞り込み、詳細表示、名前検索、言語切り替えを順に確認できます。</p></div>
-    <iframe class="demo-frame" src="https://www.youtube-nocookie.com/embed/cF7srCTVBxg"
-        title="Purple Station｜電子機器ECサイトの操作デモ（日本語）"
-        referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen"
-        loading="lazy" allowfullscreen></iframe>
-    <p class="demo-links"><a href="https://youtu.be/cF7srCTVBxg">YouTubeで視聴する ↗</a></p>
-    <ul class="demo-chapters" aria-label="収録内容"><li>ホームとカテゴリー</li><li>中古フィルター</li><li>商品詳細</li><li>キーワード検索</li><li>言語切り替え</li></ul>
-    <div class="demo-links"><a href="https://icerager.github.io/purple-station-demo/?lang=ja">ブラウザで商品デモを開く ↗</a><a href="https://github.com/icerager/purple-station-demo">公開デモのリポジトリ ↗</a></div>
+    <div class="section-head"><h2>操作デモ</h2><p>商品写真を掲載した GitHub Pages の実画面を録画しました。確認したい操作を選んで、日本語字幕付きの短いクリップをご覧ください。</p></div>
+    <div class="grid two feature-videos">
+    <article class="card feature-video">
+        <h3>カテゴリーと商品区分</h3>
+        <p>タブレットに絞り込んだ後、中古だけを表示します。</p>
+        <iframe class="demo-frame" src="https://www.youtube-nocookie.com/embed/o2Bgee6e578"
+                title="Purple Station｜カテゴリーと商品区分" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy" allowfullscreen></iframe>
+        <a href="https://youtu.be/o2Bgee6e578">YouTubeで視聴する ↗</a>
+    </article>
+    <article class="card feature-video">
+        <h3>商品写真と詳細</h3>
+        <p>商品カードから写真・価格・説明を確認します。</p>
+        <iframe class="demo-frame" src="https://www.youtube-nocookie.com/embed/ownfUaTmeZE"
+                title="Purple Station｜商品写真と詳細" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy" allowfullscreen></iframe>
+        <a href="https://youtu.be/ownfUaTmeZE">YouTubeで視聴する ↗</a>
+    </article>
+    <article class="card feature-video">
+        <h3>商品名の検索</h3>
+        <p>「Galaxy S25」で検索し、該当する2件を確認します。</p>
+        <iframe class="demo-frame" src="https://www.youtube-nocookie.com/embed/RSXWxxHzClU"
+                title="Purple Station｜商品名の検索" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy" allowfullscreen></iframe>
+        <a href="https://youtu.be/RSXWxxHzClU">YouTubeで視聴する ↗</a>
+    </article>
+    <article class="card feature-video">
+        <h3>言語の切り替え</h3>
+        <p>タブレットの絞り込みを保ったまま、日本語と韓国語を切り替えます。</p>
+        <iframe class="demo-frame" src="https://www.youtube-nocookie.com/embed/975m7hOGvC4"
+                title="Purple Station｜言語の切り替え" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy" allowfullscreen></iframe>
+        <a href="https://youtu.be/975m7hOGvC4">YouTubeで視聴する ↗</a>
+    </article>
+    </div>
+    <div class="demo-links"><a href="https://icerager.github.io/purple-station-demo/?lang=ja">ブラウザで商品デモを開く ↗</a><a href="https://github.com/icerager/purple-station-demo">公開デモのリポジトリ ↗</a><a href="https://icerager.github.io/purple-station-demo/?lang=ja#photo-credits">商品画像クレジット ↗</a></div>
     <p class="muted-note">公開デモは商品閲覧専用です。掲載価格はサンプルです。会員・決済・買取の操作には、別途Spring BootとMySQLを起動する環境が必要です。</p>
 </div></section>
 
@@ -102,7 +134,7 @@ section.section{padding:56px 0;border-bottom:1px solid var(--line)}.section-head
         <thead><tr><th scope="col">対象</th><th scope="col">確認内容</th><th scope="col">結果</th></tr></thead>
         <tbody>
             <tr><td>Gradle / Spring Boot</td><td>既存テスト3件とJARビルド。Spring起動・ローカルMySQLの接続を確認</td><td class="result">成功</td></tr>
-            <tr><td>公開商品一覧</td><td>新品5件と中古5件を表示。タブレット3件 → 中古タブレット1件</td><td class="result">確認済み</td></tr>
+            <tr><td>公開商品一覧</td><td>画像付きで新品5件と中古5件を表示。タブレット3件 → 中古タブレット1件</td><td class="result">確認済み</td></tr>
             <tr><td>公開デモの操作</td><td>商品詳細、商品名の検索、検索条件を維持した言語切り替え</td><td class="result">確認済み</td></tr>
         </tbody>
     </table></div>
