@@ -26,7 +26,7 @@ section.section{padding:56px 0;border-bottom:1px solid var(--line)}.section-head
 <header class="top"><div class="shell">
     <a class="brand" href="#top"><span class="mark" aria-hidden="true">P</span>Purple Station</a>
     <nav class="nav" aria-label="ページ内ナビゲーション">
-        <a href="#overview">概要</a><a href="#flow">業務フロー</a><a href="#design">設計</a><a href="#features">実装</a><a href="#demo">デモ</a><a href="#test">検証</a>
+        <a href="#overview">概要</a><a href="#flow">業務フロー</a><a href="#design">設計</a><a href="#features">実装</a><a href="#demo">商品デモ</a><a href="#admin-demo">管理者デモ</a><a href="#test">検証</a>
     </nav>
 </div></header>
 <main id="main">
@@ -51,7 +51,7 @@ section.section{padding:56px 0;border-bottom:1px solid var(--line)}.section-head
         <article class="card"><h3>購入と配送を管理する</h3><p>カートから注文し、テスト決済後に在庫を更新。管理者が配送状況を更新します。</p></article>
         <article class="card"><h3>中古品を査定する</h3><p>会員が写真を添えて申し込み、管理者が査定額を提示。合意後に商品登録へ進めます。</p></article>
     </div>
-    <nav class="jump" aria-label="目次"><a href="#flow">業務フローと権限</a><a href="#design">システム・DB設計</a><a href="#features">実装上の工夫</a><a href="#demo">操作デモ</a><a href="#test">検証結果</a><a href="#future">今後の改善</a></nav>
+    <nav class="jump" aria-label="目次"><a href="#flow">業務フローと権限</a><a href="#design">システム・DB設計</a><a href="#features">実装上の工夫</a><a href="#demo">商品デモ</a><a href="#admin-demo">管理者デモ</a><a href="#test">検証結果</a><a href="#future">今後の改善</a></nav>
 </div></section>
 
 <section id="flow" class="section"><div class="shell">
@@ -128,6 +128,38 @@ section.section{padding:56px 0;border-bottom:1px solid var(--line)}.section-head
     <p class="muted-note">公開デモは商品閲覧専用です。掲載価格はサンプルです。会員・決済・買取の操作には、別途Spring BootとMySQLを起動する環境が必要です。</p>
 </div></section>
 
+<section id="admin-demo" class="section"><div class="shell">
+    <div class="section-head"><h2>管理者操作デモ</h2>
+        <p>Spring Boot と MySQL を起動した検証環境の実画面です。架空の会員・注文・買取データを使用しています。</p>
+    </div>
+    <div class="grid two feature-videos">
+    <article class="card feature-video">
+        <h3>商品管理</h3>
+        <p>写真付き商品を登録し、在庫を修正したあと、販売停止に切り替えます。</p>
+        <iframe class="demo-frame" src="https://www.youtube-nocookie.com/embed/C_Uo4_u-WA4"
+                title="Purple Station｜商品管理" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy" allowfullscreen></iframe>
+        <a href="https://youtu.be/C_Uo4_u-WA4">YouTubeで視聴する ↗</a>
+    </article>
+    <article class="card feature-video">
+        <h3>注文・配送と会員ランク</h3>
+        <p>支払い済みの注文を配送準備・配送中・配送完了へ進め、会員ランクが SILVER に更新されたことを確認します。</p>
+        <iframe class="demo-frame" src="https://www.youtube-nocookie.com/embed/b9a5SlTym4c"
+                title="Purple Station｜注文・配送と会員ランク" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy" allowfullscreen></iframe>
+        <a href="https://youtu.be/b9a5SlTym4c">YouTubeで視聴する ↗</a>
+    </article>
+    <article class="card feature-video">
+        <h3>買取査定と中古商品登録</h3>
+        <p>査定を開始して見積額を提示し、会員の承諾後に買取を完了します。写真を引き継いで中古商品として登録します。</p>
+        <iframe class="demo-frame" src="https://www.youtube-nocookie.com/embed/jcgSQtPbAG8"
+                title="Purple Station｜買取査定と中古商品登録" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy" allowfullscreen></iframe>
+        <a href="https://youtu.be/jcgSQtPbAG8">YouTubeで視聴する ↗</a>
+    </article>
+    </div>
+</div></section>
+
 <section id="test" class="section"><div class="shell">
     <div class="section-head"><h2>検証結果</h2><p>ローカルのアプリケーションとGitHub Pagesで確認した項目を示します。</p></div>
     <div class="table-wrap"><table>
@@ -136,6 +168,7 @@ section.section{padding:56px 0;border-bottom:1px solid var(--line)}.section-head
             <tr><td>Gradle / Spring Boot</td><td>既存テスト3件とJARビルド。Spring起動・ローカルMySQLの接続を確認</td><td class="result">成功</td></tr>
             <tr><td>公開商品一覧</td><td>画像付きで新品5件と中古5件を表示。タブレット3件 → 中古タブレット1件</td><td class="result">確認済み</td></tr>
             <tr><td>公開デモの操作</td><td>商品詳細、商品名の検索、検索条件を維持した言語切り替え</td><td class="result">確認済み</td></tr>
+            <tr><td>管理者機能（検証環境）</td><td>会員の管理画面アクセス拒否、商品登録・在庫変更・販売停止、配送完了後のランク更新、買取済み商品の写真付き登録</td><td class="result">確認済み</td></tr>
         </tbody>
     </table></div>
 </div></section>
